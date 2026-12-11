@@ -1,0 +1,25 @@
+print(" pharmacy inventory management system")
+print("------------------------------------")
+print("welciome to pharmacy stock management")
+medicine_id=input("enter medicine ID:")
+medicine_name=input("enter medicine name") 
+batch_number=input("enter batch number:")
+available_stock=int(input("enter available stocK:"))
+expiry_date=input("enter date:")   
+print(medicine_id)
+print(medicine_name)
+print(batch_number)
+print(available_stock)
+print(expiry_date)
+print("----------------------")
+print("stock status report")
+print("----------------------")
+if available_stock ==0:
+   print("out of the stock")
+elif available_stock >0 and available_stock<50:
+  print("low stock alert")
+elif available_stock >=50and available_stock<200:
+  print("moderate stock")
+else:
+  print("sufficient stock")
+  print("availability quantity:",available_stock,"tablets")
